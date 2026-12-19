@@ -1,0 +1,54 @@
+Windows Intrusion Monitor
+Copyright (c) 2026 Fettschuerzen Chad. All rights reserved.
+
+License: Proprietary Freeware
+
+This software and its associated documentation (the "Software") are proprietary
+freeware owned by Fettschuerzen Chad. The Software is free for personal and commercial use.
+
+1. Grant of use
+
+   Subject to the terms of this license, you may install and use the Software, without
+   payment, for personal and commercial purposes.
+
+2. Ownership and reservation of rights
+
+   The Software is licensed, not sold. Copyright (c) 2026 Fettschuerzen Chad. All rights
+   are reserved. All rights not expressly granted by this license are reserved by the
+   copyright holder.
+
+3. Restrictions
+
+   You may not redistribute, sublicense, rent, lease, lend, sell, publish or otherwise
+   transfer the Software, or create derivative works of the Software, except to the
+   extent expressly permitted by applicable law or agreed in writing by the copyright
+   holder.
+
+4. Third-party components
+
+   Third-party components included in or used to build the Software remain governed by
+   their own licenses and copyright notices. Those notices and license texts are
+   provided in THIRD_PARTY_NOTICES.txt and the licenses directory of this package. Nothing
+   in this license limits or replaces the rights or obligations stated in those
+   third-party licenses.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+   AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+   OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. Termination
+
+   This license terminates automatically if you breach any of its terms. On termination
+   you must stop using the Software and remove all copies of the Software in your
+   possession or control.
+
+7. Entire agreement
+
+   This license constitutes the entire agreement between you and the copyright holder
+   concerning the Software and supersedes any prior or contemporaneous agreements,
+   communications or representations relating to it.
